@@ -1,0 +1,1543 @@
+{
+  "categories": [
+    { "id": "c1", "title": "Italian", "color": "#800080" },
+    { "id": "c2", "title": "Quick & Easy", "color": "#FF0000" },
+    { "id": "c3", "title": "Hamburgers", "color": "#FFA500" },
+    { "id": "c4", "title": "German", "color": "#FFC107" },
+    { "id": "c5", "title": "Light & Lovely", "color": "#0000FF" },
+    { "id": "c6", "title": "Exotic", "color": "#008000" },
+    { "id": "c7", "title": "Breakfast", "color": "#ADD8E6" },
+    { "id": "c8", "title": "Asian", "color": "#90EE90" },
+    { "id": "c9", "title": "French", "color": "#FFC1CC" },
+    { "id": "c10", "title": "Summer", "color": "#008080" },
+    { "id": "c11", "title": "Desserts", "color": "#D96F32" },
+    { "id": "c12", "title": "Hearty", "color": "#8C1007" }
+  ],
+  "meals": [
+    {
+      "id": "m1",
+      "categories": ["c1", "c2"],
+      "title": "Spaghetti with Tomato Sauce",
+      "affordability": "affordable",
+      "price": 6.5,
+      "complexity": "simple",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Spaghetti_Bolognese_mit_Parmesan_oder_Grana_Padano.jpg/800px-Spaghetti_Bolognese_mit_Parmesan_oder_Grana_Padano.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2018/07/18/19/12/pasta-3547078_1280.jpg",
+      "duration": 20,
+      "ingredients": [
+        "4 Tomatoes",
+        "1 Tablespoon of Olive Oil",
+        "1 Onion",
+        "250g Spaghetti",
+        "Spices",
+        "Cheese (optional)"
+      ],
+      "steps": [
+        "Cut the tomatoes and the onion into small pieces.",
+        "Boil some water - add salt to it once it boils.",
+        "Put the spaghetti into the boiling water - they should be done in about 10 to 12 minutes.",
+        "In the meantime, heaten up some olive oil and add the cut onion.",
+        "After 2 minutes, add the tomato pieces, salt, pepper and your other spices.",
+        "The sauce will be done once the spaghetti are.",
+        "Feel free to add some cheese on top of the finished dish."
+      ],
+      "isGlutenFree": false,
+      "isVegan": true,
+      "isVegetarian": true,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m4",
+      "categories": ["c4"],
+      "title": "Wiener Schnitzel",
+      "affordability": "luxurious",
+      "price": 18.5,
+      "complexity": "challenging",
+      "imageUrl": "https://cdn.pixabay.com/photo/2018/03/31/19/29/schnitzel-3279045_1280.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/10/30/13/51/schnitzel-2902568_1280.jpg",
+      "duration": 60,
+      "ingredients": [
+        "8 Veal Cutlets",
+        "4 Eggs",
+        "200g Bread Crumbs",
+        "100g Flour",
+        "300ml Butter",
+        "100g Vegetable Oil",
+        "Salt",
+        "Lemon Slices"
+      ],
+      "steps": [
+        "Tenderize the veal to about 2–4mm, and salt on both sides.",
+        "On a flat plate, stir the eggs briefly with a fork.",
+        "Lightly coat the cutlets in flour then dip into the egg, and finally, coat in breadcrumbs.",
+        "Heat the butter and oil in a large pan (allow the fat to get very hot) and fry the schnitzels until golden brown on both sides.",
+        "Make sure to toss the pan regularly so that the schnitzels are surrounded by oil and the crumbing becomes ‘fluffy’.",
+        "Remove, and drain on kitchen paper. Fry the parsley in the remaining oil and drain.",
+        "Place the schnitzels on awarmed plate and serve garnishedwith parsley and slices of lemon."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m5",
+      "categories": ["c2", "c5", "c10"],
+      "title": "Salad with Smoked Salmon",
+      "affordability": "luxurious",
+      "price": 15.25,
+      "complexity": "simple",
+      "imageUrl": "https://cdn.pixabay.com/photo/2016/10/25/13/29/smoked-salmon-salad-1768890_1280.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2018/02/08/15/23/food-3139462_1280.jpg",
+      "duration": 15,
+      "ingredients": [
+        "Arugula",
+        "Lamb's Lettuce",
+        "Parsley",
+        "Fennel",
+        "200g Smoked Salmon",
+        "Mustard",
+        "Balsamic Vinegar",
+        "Olive Oil",
+        "Salt and Pepper"
+      ],
+      "steps": [
+        "Wash and cut salad and herbs",
+        "Dice the salmon",
+        "Process mustard, vinegar and olive oil into a dessing",
+        "Prepare the salad",
+        "Add salmon cubes and dressing"
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m6",
+      "categories": ["c6", "c10"],
+      "title": "Delicious Orange Mousse",
+      "affordability": "affordable",
+      "price": 7.8,
+      "complexity": "hard",
+      "imageUrl": "https://cdn.pixabay.com/photo/2017/05/01/05/18/pastry-2274750_1280.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/05/07/08/56/dessert-2292290_1280.jpg",
+      "duration": 240,
+      "ingredients": [
+        "4 Sheets of Gelatine",
+        "150ml Orange Juice",
+        "80g Sugar",
+        "300g Yoghurt",
+        "200g Cream",
+        "Orange Peel"
+      ],
+      "steps": [
+        "Dissolve gelatine in pot",
+        "Add orange juice and sugar",
+        "Take pot off the stove",
+        "Add 2 tablespoons of yoghurt",
+        "Stir gelatin under remaining yoghurt",
+        "Cool everything down in the refrigerator",
+        "Whip the cream and lift it under die orange mass",
+        "Cool down again for at least 4 hours",
+        "Serve with orange peel"
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m7",
+      "categories": ["c7"],
+      "title": "Pancakes",
+      "affordability": "affordable",
+      "price": 5.2,
+      "complexity": "simple",
+      "imageUrl": "https://cdn.pixabay.com/photo/2018/07/10/21/23/pancake-3529653_1280.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/01/30/13/49/pancakes-2020865_1280.jpg",
+      "duration": 20,
+      "ingredients": [
+        "1 1/2 Cups all-purpose Flour",
+        "3 1/2 Teaspoons Baking Powder",
+        "1 Teaspoon Salt",
+        "1 Tablespoon White Sugar",
+        "1 1/4 cups Milk",
+        "1 Egg",
+        "3 Tablespoons Butter, melted"
+      ],
+      "steps": [
+        "In a large bowl, sift together the flour, baking powder, salt and sugar.",
+        "Make a well in the center and pour in the milk, egg and melted butter; mix until smooth.",
+        "Heat a lightly oiled griddle or frying pan over medium high heat.",
+        "Pour or scoop the batter onto the griddle, using approximately 1/4 cup for each pancake. Brown on both sides and serve hot."
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m8",
+      "categories": ["c8"],
+      "title": "Creamy Indian Chicken Curry",
+      "affordability": "pricey",
+      "price": 13.4,
+      "complexity": "challenging",
+      "imageUrl": "https://cdn.pixabay.com/photo/2018/06/18/16/05/indian-food-3482749_1280.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2018/10/24/22/27/curry-3771497_1280.jpg",
+      "duration": 35,
+      "ingredients": [
+        "4 Chicken Breasts",
+        "1 Onion",
+        "2 Cloves of Garlic",
+        "1 Piece of Ginger",
+        "4 Tablespoons Almonds",
+        "1 Teaspoon Cayenne Pepper",
+        "500ml Coconut Milk"
+      ],
+      "steps": [
+        "Slice and fry the chicken breast",
+        "Process onion, garlic and ginger into paste and sauté everything",
+        "Add spices and stir fry",
+        "Add chicken breast + 250ml of water and cook everything for 10 minutes",
+        "Add coconut milk",
+        "Serve with rice"
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m9",
+      "categories": ["c9"],
+      "title": "Chocolate Souffle",
+      "affordability": "affordable",
+      "price": 8.5,
+      "complexity": "hard",
+      "imageUrl": "https://cdn.pixabay.com/photo/2014/08/07/21/07/souffle-412785_1280.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2016/11/29/12/54/dessert-1869758_1280.jpg",
+      "duration": 45,
+      "ingredients": [
+        "1 Teaspoon melted Butter",
+        "2 Tablespoons white Sugar",
+        "2 Ounces 70% dark Chocolate, broken into pieces",
+        "1 Tablespoon Butter",
+        "1 Tablespoon all-purpose Flour",
+        "4 1/3 tablespoons cold Milk",
+        "1 Pinch Salt",
+        "1 Pinch Cayenne Pepper",
+        "1 Large Egg Yolk",
+        "2 Large Egg Whites",
+        "1 Pinch Cream of Tartar",
+        "1 Tablespoon white Sugar"
+      ],
+      "steps": [
+        "Preheat oven to 190°C. Line a rimmed baking sheet with parchment paper.",
+        "Brush bottom and sides of 2 ramekins lightly with 1 teaspoon melted butter; cover bottom and sides right up to the rim.",
+        "Add 1 tablespoon white sugar to ramekins. Rotate ramekins until sugar coats all surfaces.",
+        "Place chocolate pieces in a metal mixing bowl.",
+        "Place bowl over a pan of about 3 cups hot water over low heat.",
+        "Melt 1 tablespoon butter in a skillet over medium heat. Sprinkle in flour. Whisk until flour is incorporated into butter and mixture thickens.",
+        "Whisk in cold milk until mixture becomes smooth and thickens. Transfer mixture to bowl with melted chocolate.",
+        "Add salt and cayenne pepper. Mix together thoroughly. Add egg yolk and mix to combine.",
+        "Leave bowl above the hot (not simmering) water to keep chocolate warm while you whip the egg whites.",
+        "Place 2 egg whites in a mixing bowl; add cream of tartar. Whisk until mixture begins to thicken and a drizzle from the whisk stays on the surface about 1 second before disappearing into the mix.",
+        "Add 1/3 of sugar and whisk in. Whisk in a bit more sugar about 15 seconds.",
+        "whisk in the rest of the sugar. Continue whisking until mixture is about as thick as shaving cream and holds soft peaks, 3 to 5 minutes.",
+        "Transfer a little less than half of egg whites to chocolate.",
+        "Mix until egg whites are thoroughly incorporated into the chocolate.",
+        "Add the rest of the egg whites; gently fold into the chocolate with a spatula, lifting from the bottom and folding over.",
+        "Stop mixing after the egg white disappears. Divide mixture between 2 prepared ramekins. Place ramekins on prepared baking sheet.",
+        "Bake in preheated oven until scuffles are puffed and have risen above the top of the rims, 12 to 15 minutes."
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m10",
+      "categories": ["c2", "c5", "c10"],
+      "title": "Asparagus Salad with Cherry Tomatoes",
+      "affordability": "luxurious",
+      "price": 14.0,
+      "complexity": "simple",
+      "imageUrl": "https://cdn.pixabay.com/photo/2018/04/09/18/26/asparagus-3304997_1280.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2016/11/29/09/24/salad-1868991_1280.jpg",
+      "duration": 30,
+      "ingredients": [
+        "White and Green Asparagus",
+        "30g Pine Nuts",
+        "300g Cherry Tomatoes",
+        "Salاد",
+        "Salt, Pepper and Olive Oil"
+      ],
+      "steps": [
+        "Wash, peel and cut the asparagus",
+        "Cook in salted water",
+        "Salt and pepper the asparagus",
+        "Roast the pine nuts",
+        "Halve the tomatoes",
+        "Mix with asparagus, salad and dressing",
+        "Serve with Baguette"
+      ],
+      "isGlutenFree": true,
+      "isVegan": true,
+      "isVegetarian": true,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m11",
+      "categories": ["c1", "c11"],
+      "title": "Hearty Minestrone Soup",
+      "affordability": "affordable",
+      "price": 8.75,
+      "complexity": "simple",
+      "imageUrl": "https://media.istockphoto.com/id/172474141/nl/foto/minestrone-soup.jpg?s=612x612&w=0&k=20&c=Es5zEzzljQU5npCH2D4ptf_lue2IDBNVrPF74lYjWhg=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/03/23/19/57/vegetable-soup-2169487_1280.jpg",
+      "duration": 40,
+      "ingredients": [
+        "2 Tbsp Olive Oil",
+        "1 Onion, diced",
+        "2 Carrots, diced",
+        "2 Celery Stalks, diced",
+        "2 cloves Garlic, minced",
+        "1 can (400g) Diced Tomatoes",
+        "1 cup Green Beans, chopped",
+        "1 Zucchini, diced",
+        "1.5L Vegetable Broth",
+        "1 cup small Pasta",
+        "1 can Kidney Beans, rinsed",
+        "Salt, Pepper, Italian Herbs"
+      ],
+      "steps": [
+        "In a large pot, heat olive oil over medium heat. Sauté onion, carrots, and celery until softened.",
+        "Add garlic and cook for another minute.",
+        "Add diced tomatoes, green beans, zucchini, and vegetable broth. Bring to a boil.",
+        "Reduce heat and simmer for 15 minutes.",
+        "Add pasta and kidney beans. Cook for another 10 minutes or until pasta is al dente.",
+        "Season with salt, pepper, and herbs. Serve hot, garnished with Parmesan cheese if desired."
+      ],
+      "isGlutenFree": false,
+      "isVegan": true,
+      "isVegetarian": true,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m12",
+      "categories": ["c3", "c12"],
+      "title": "Beef Tacos",
+      "affordability": "affordable",
+      "price": 9.5,
+      "complexity": "simple",
+      "imageUrl": "https://media.istockphoto.com/id/1067449580/nl/foto/taco-met-rundvlees-avocado-en-tomaat.jpg?s=612x612&w=0&k=20&c=krqP5DrwfkNKSEwN5qKI_sDYlyOYbdZXTuB9vpFTaiM=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2019/06/24/02/07/tacos-4294634_1280.jpg",
+      "duration": 25,
+      "ingredients": [
+        "500g Ground Beef",
+        "1 packet Taco Seasoning",
+        "8 Taco Shells",
+        "1 cup Lettuce, shredded",
+        "1 Tomato, diced",
+        "1/2 cup Cheddar Cheese, grated",
+        "1/4 cup Sour Cream",
+        "Salsa"
+      ],
+      "steps": [
+        "Brown the ground beef in a skillet over medium heat. Drain excess fat.",
+        "Stir in taco seasoning and the amount of water specified on the packet. Simmer for 5 minutes.",
+        "Meanwhile, heat taco shells as directed on the package.",
+        "Fill taco shells with beef mixture. Top with lettuce, tomato, cheese, sour cream, and salsa."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m13",
+      "categories": ["c4"],
+      "title": "Coq au Vin",
+      "affordability": "luxurious",
+      "price": 22.0,
+      "complexity": "challenging",
+      "imageUrl": "https://media.istockphoto.com/id/162245436/nl/foto/french-dinner.jpg?s=612x612&w=0&k=20&c=5NUPiImoDaIlwdf4RVxbr3PCDxg2YJfApam8Wf-nn1Q=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2016/08/24/16/21/food-1617416_1280.jpg",
+      "duration": 150,
+      "ingredients": [
+        "1 whole Chicken, cut into pieces",
+        "200g Bacon, diced",
+        "20 Pearl Onions",
+        "250g Mushrooms, sliced",
+        "2 cloves Garlic, minced",
+        "750ml Red Wine",
+        "2 cups Chicken Stock",
+        "2 Tbsp Tomato Paste",
+        "Fresh Thyme",
+        "Bay Leaf",
+        "3 Tbsp Flour",
+        "Butter"
+      ],
+      "steps": [
+        "In a large Dutch oven, cook bacon until crispy. Remove and set aside.",
+        "Season chicken with salt and pepper. Brown in the bacon fat. Remove and set aside.",
+        "Sauté pearl onions and mushrooms until browned. Add garlic and cook for 1 minute.",
+        "Sprinkle in flour and stir for 2 minutes. Slowly add red wine and chicken stock, scraping the bottom.",
+        "Add tomato paste, thyme, bay leaf, bacon, and chicken back to the pot. Bring to a simmer.",
+        "Cover and cook on low heat for 1.5 hours, or until chicken is very tender.",
+        "Serve with mashed potatoes or crusty bread."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m14",
+      "categories": ["c5"],
+      "title": "Greek Quinoa Bowl",
+      "affordability": "affordable",
+      "price": 10.25,
+      "complexity": "simple",
+      "imageUrl": "https://media.istockphoto.com/id/1164380713/nl/foto/griekse-ge%C3%AFnspireerde-lunch-bowl-met-kip-en-quinoa.jpg?s=612x612&w=0&k=20&c=MksxiB4LAIl-hhJGVjy-82x00wZjZ_9KWLB4ptv7bhg=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2018/07/18/19/12/greek-salad-3547077_1280.jpg",
+      "duration": 30,
+      "ingredients": [
+        "1 cup Quinoa, rinsed",
+        "2 cups Water",
+        "1 Cucumber, diced",
+        "1 cup Cherry Tomatoes, halved",
+        "1/2 Red Onion, sliced",
+        "1/2 cup Kalamata Olives",
+        "100g Feta Cheese, crumbled",
+        "3 Tbsp Olive Oil",
+        "1 Lemon, juiced",
+        "Oregano",
+        "Salt & Pepper"
+      ],
+      "steps": [
+        "Cook quinoa in water according to package instructions. Let cool.",
+        "In a large bowl, combine cooled quinoa, cucumber, tomatoes, red onion, and olives.",
+        "In a small bowl, whisk together olive oil, lemon juice, oregano, salt, and pepper.",
+        "Pour dressing over the quinoa mixture and toss to combine.",
+        "Top with crumbled feta cheese before serving."
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m15",
+      "categories": ["c6"],
+      "title": "New York Cheesecake",
+      "affordability": "pricey",
+      "price": 16.0,
+      "complexity": "hard",
+      "imageUrl": "https://media.istockphoto.com/id/1225491381/nl/foto/cheesecake-met-karamelsaus.jpg?s=612x612&w=0&k=20&c=MYzUhbRX2ul1SBfKx4ghoREN-5p2pAWhUKJ8icGzjCQ=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/04/30/18/33/cheesecake-2274348_1280.jpg",
+      "duration": 360,
+      "ingredients": [
+        "200g Graham Cracker Crumbs",
+        "100g Butter, melted",
+        "900g Cream Cheese, softened",
+        "250g Sugar",
+        "3 Tbsp Flour",
+        "1 tsp Vanilla Extract",
+        "4 Eggs",
+        "200ml Sour Cream"
+      ],
+      "steps": [
+        "Preheat oven to 160°C. Mix cracker crumbs and melted butter. Press into a springform pan.",
+        "Beat cream cheese, sugar, flour, and vanilla until smooth. Add eggs one at a time, beating on low.",
+        "Stir in sour cream. Pour filling over crust.",
+        "Bake for 1 hour. Turn off oven and let cake cool in oven with door slightly open for 1 hour.",
+        "Remove and refrigerate for at least 4 hours, preferably overnight."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m16",
+      "categories": ["c7"],
+      "title": "Full English Breakfast",
+      "affordability": "pricey",
+      "price": 12.5,
+      "complexity": "simple",
+      "imageUrl": "https://media.istockphoto.com/id/917646522/nl/foto/engels-ontbijt-worstjes-ei-bonen-spek.jpg?s=612x612&w=0&k=20&c=B--yKeKm79PGo_x3bQLuH7gZYMAuClOyXOMZVrVtzdc=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/04/12/21/42/breakfast-1224889_1280.jpg",
+      "duration": 30,
+      "ingredients": [
+        "4 Sausages",
+        "4 slices Bacon",
+        "2 Eggs",
+        "1 Tomato, halved",
+        "4-6 Mushrooms, sliced",
+        "1 can Baked Beans",
+        "2 slices Bread",
+        "Butter for frying"
+      ],
+      "steps": [
+        "Grill or fry the sausages and bacon until cooked through.",
+        "Fry the eggs to your liking.",
+        "Grill the tomato halves and mushrooms until softened.",
+        "Heat the baked beans in a small saucepan.",
+        "Toast the bread and butter it.",
+        "Arrange all components on a warm plate and serve immediately."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m17",
+      "categories": ["c8"],
+      "title": "Thai Green Curry",
+      "affordability": "pricey",
+      "price": 14.75,
+      "complexity": "challenging",
+      "imageUrl": "https://media.istockphoto.com/id/479654210/nl/foto/shrimp-in-curry-sauce-in-the-pan-horizontal-top-view.jpg?s=612x612&w=0&k=20&c=Myjz3Qeidx5ctfrsk2x8Dd_v-4B2yNKzSxMkAe5ESsk=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/06/30/20/50/thai-curry-2461400_1280.jpg",
+      "duration": 40,
+      "ingredients": [
+        "400ml Coconut Milk",
+        "2-3 Tbsp Green Curry Paste",
+        "500g Chicken Breast, sliced",
+        "1 Eggplant, cubed",
+        "1 Red Bell Pepper, sliced",
+        "1 Tbsp Fish Sauce",
+        "1 tsp Palm Sugar",
+        "Thai Basil Leaves",
+        "1 Lime, juiced",
+        "Jasmine Rice to serve"
+      ],
+      "steps": [
+        "Heat a few tablespoons of the thick coconut cream from the top of the can in a wok.",
+        "Fry the curry paste for 1-2 minutes until fragrant.",
+        "Add chicken and cook until sealed.",
+        "Add the rest of the coconut milk, eggplant, and bell pepper. Simmer for 15 minutes.",
+        "Season with fish sauce, palm sugar, and lime juice. Stir through basil leaves.",
+        "Serve immediately with jasmine rice."
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m18",
+      "categories": ["c9"],
+      "title": "Apple Pie",
+      "affordability": "affordable",
+      "price": 9.0,
+      "complexity": "challenging",
+      "imageUrl": "https://media.istockphoto.com/id/1311504465/nl/foto/samenstelling-met-heerlijke-appeltaart-op-lichte-achtergrond-vlakke-leg.jpg?s=612x612&w=0&k=20&c=FCj7cy9vnoXFlhbgn80Fv_VDGFozxQpVwfZAXJvWatU=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2016/11/18/15/37/apple-pie-1836239_1280.jpg",
+      "duration": 90,
+      "ingredients": [
+        "Shortcrust Pastry for a double crust",
+        "6-8 Apples, peeled and sliced",
+        "100g Sugar",
+        "1 tsp Cinnamon",
+        "1/4 tsp Nutmeg",
+        "1 Tbsp Lemon Juice",
+        "2 Tbsp Butter",
+        "1 Egg, beaten (for glaze)"
+      ],
+      "steps": [
+        "Preheat oven to 190°C. Line a pie dish with one pastry sheet.",
+        "Toss apple slices with sugar, spices, and lemon juice.",
+        "Fill the pastry base with the apple mixture. Dot with butter.",
+        "Cover with the second pastry sheet. Crimp edges and cut slits in the top.",
+        "Brush with beaten egg for a golden finish.",
+        "Bake for 45-50 minutes until pastry is golden and filling is bubbling."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m19",
+      "categories": ["c10"],
+      "title": "Grilled Salmon with Asparagus",
+      "affordability": "luxurious",
+      "price": 19.5,
+      "complexity": "simple",
+      "imageUrl": "https://cdn.pixabay.com/photo/2016/06/28/17/32/salmon-1485014_1280.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2014/11/05/15/57/salmon-518032_1280.jpg",
+      "duration": 25,
+      "ingredients": [
+        "2 Salmon Fillets",
+        "1 bunch Asparagus, woody ends trimmed",
+        "2 Tbsp Olive Oil",
+        "1 Lemon",
+        "Dill",
+        "Salt & Pepper"
+      ],
+      "steps": [
+        "Preheat grill or oven to 200°C.",
+        "Place salmon and asparagus on a baking sheet. Drizzle with olive oil.",
+        "Season with salt, pepper, and dill. Slice half the lemon and place on top.",
+        "Grill/Bake for 12-15 minutes, until salmon flakes easily and asparagus is tender.",
+        "Serve with a wedge of the remaining lemon."
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m20",
+      "categories": ["c11"],
+      "title": "French Onion Soup",
+      "affordability": "affordable",
+      "price": 8.0,
+      "complexity": "challenging",
+      "imageUrl": "https://media.istockphoto.com/id/153479135/nl/foto/french-onion-soup.jpg?s=612x612&w=0&k=20&c=-6QbhHuIwPf5AlEDEtLY91KWh8Sov994Qa2-vzRQL2U=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2016/11/29/12/54/soup-1869756_1280.jpg",
+      "duration": 90,
+      "ingredients": [
+        "5 large Onions, thinly sliced",
+        "3 Tbsp Butter",
+        "1 Tbsp Olive Oil",
+        "1 tsp Sugar",
+        "2 cloves Garlic, minced",
+        "1/2 cup White Wine",
+        "1.5L Beef Stock",
+        "Bay Leaf, Thyme",
+        "Baguette Slices",
+        "Gruyère Cheese, grated"
+      ],
+      "steps": [
+        "Melt butter with oil in a large pot. Add onions and cook on low for 30 mins, stirring occasionally.",
+        "Add sugar and increase heat slightly. Cook for another 20-30 mins until caramelized.",
+        "Add garlic and cook for 1 min. Add wine and scrape the bottom.",
+        "Add stock and herbs. Simmer for 30 mins. Season.",
+        "Ladle into bowls, top with a baguette slice and a handful of cheese.",
+        "Grill until cheese is melted and bubbling."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m21",
+      "categories": ["c12", "c1"],
+      "title": "Vegetable Lasagna",
+      "affordability": "affordable",
+      "price": 11.25,
+      "complexity": "challenging",
+      "imageUrl": "https://media.istockphoto.com/id/499206990/nl/foto/baked-lasagna-on-a-baking-sheet.jpg?s=612x612&w=0&k=20&c=fgt1WMAYPGv4ThyfMWIiGuO9cTxRzqJLtSDnwfLhu-s=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/03/23/19/57/lasagna-2169488_1280.jpg",
+      "duration": 80,
+      "ingredients": [
+        "Lasagna Sheets",
+        "1 Zucchini, diced",
+        "1 Eggplant, diced",
+        "1 Bell Pepper, diced",
+        "500g Spinach",
+        "1 jar Tomato Pasta Sauce",
+        "500g Ricotta Cheese",
+        "1 Egg",
+        "200g Mozzarella, grated",
+        "Parmesan Cheese",
+        "Basil"
+      ],
+      "steps": [
+        "Sauté vegetables until softened. Wilt spinach in a separate pan. Let cool and squeeze out water.",
+        "Mix ricotta, egg, and half the mozzarella.",
+        "Preheat oven to 180°C.",
+        "In a baking dish, layer sauce, lasagna sheets, vegetables, and ricotta mixture. Repeat.",
+        "Finish with a layer of pasta, sauce, and the remaining mozzarella and parmesan.",
+        "Cover with foil and bake for 30 mins. Uncover and bake for 15 more mins until golden.",
+        "Let rest for 10 minutes before serving."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m22",
+      "categories": ["c8"],
+      "title": "Beef Bourguignon",
+      "affordability": "luxurious",
+      "price": 23.5,
+      "complexity": "hard",
+      "imageUrl": "https://media.istockphoto.com/id/2223373059/nl/foto/skillet-of-beef-bourguignon-with-tender-beef-carrots-and-mushrooms-wooden-background-top-view.jpg?s=612x612&w=0&k=20&c=1KOuJ3023bgeeuZCRpR23KORC-kSpnsID2u3-hoT6jY=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/11/23/13/32/meat-2971851_1280.jpg",
+      "duration": 210,
+      "ingredients": [
+        "1kg Beef Chuck, cubed",
+        "200g Bacon, diced",
+        "20 Pearl Onions",
+        "250g Mushrooms",
+        "2 Carrots, sliced",
+        "2 cloves Garlic",
+        "750ml Red Wine",
+        "2 cups Beef Stock",
+        "2 Tbsp Tomato Paste",
+        "Thyme, Bay Leaf",
+        "3 Tbsp Flour"
+      ],
+      "steps": [
+        "Preheat oven to 160°C.",
+        "Cook bacon until crispy. Remove. Brown beef in batches. Remove.",
+        "Sauté vegetables. Add flour and cook for 2 mins.",
+        "Add wine and stock, scraping the bottom. Add tomato paste, herbs, bacon, and beef.",
+        "Bring to a simmer, cover, and transfer to the oven for 2.5 - 3 hours, until beef is tender.",
+        "Serve with mashed potatoes or crusty bread."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m23",
+      "categories": ["c5"],
+      "title": "Mushroom Risotto",
+      "affordability": "pricey",
+      "price": 13.0,
+      "complexity": "challenging",
+      "imageUrl": "https://media.istockphoto.com/id/1368433094/nl/foto/risotto-with-mushrooms-cheese-and-thyme-vegetarian-food-italian-food.jpg?s=612x612&w=0&k=20&c=mXJTQTwqV3W7VAuILwCnQ7ppCMDZalg1aWaQJYEEXVs=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2018/07/18/19/12/risotto-3547076_1280.jpg",
+      "duration": 45,
+      "ingredients": [
+        "300g Arborio Rice",
+        "1L Vegetable Stock, kept warm",
+        "1 Onion, finely diced",
+        "2 cloves Garlic, minced",
+        "300g mixed Mushrooms, sliced",
+        "100ml White Wine",
+        "50g Butter",
+        "50g Parmesan, grated",
+        "Fresh Parsley",
+        "Truffle Oil (optional)"
+      ],
+      "steps": [
+        "Sauté mushrooms in half the butter until golden. Remove.",
+        "In the same pot, sauté onion until soft. Add garlic and rice, toast for 2 mins.",
+        "Add wine and stir until absorbed.",
+        "Add stock, one ladle at a time, stirring until absorbed before adding the next.",
+        "Continue until rice is creamy and al dente (about 20 mins).",
+        "Stir in mushrooms, remaining butter, and parmesan. Season.",
+        "Garnish with parsley and a drizzle of truffle oil."
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m24",
+      "categories": ["c6"],
+      "title": "Tiramisu",
+      "affordability": "pricey",
+      "price": 12.8,
+      "complexity": "hard",
+      "imageUrl": "https://cdn.pixabay.com/photo/2017/10/28/19/07/tiramisu-2897900_1280.jpg",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/03/19/14/24/tiramisu-2156949_1280.jpg",
+      "duration": 270,
+      "ingredients": [
+        "3 Eggs, separated",
+        "100g Sugar",
+        "250g Mascarpone",
+        "200ml strong Coffee, cooled",
+        "2 Tbsp Rum or Amaretto (optional)",
+        "Ladyfinger Biscuits",
+        "Cocoa Powder for dusting"
+      ],
+      "steps": [
+        "Whisk egg yolks and sugar until pale and thick. Whisk in mascarpone.",
+        "In a clean bowl, whisk egg whites to stiff peaks. Fold into mascarpone mixture.",
+        "Mix coffee and liquor. Quickly dip ladyfingers in the coffee and layer in a dish.",
+        "Spread over half the mascarpone cream. Add another layer of dipped ladyfingers.",
+        "Top with remaining cream. Smooth and chill for at least 4 hours, preferably overnight.",
+        "Dust generously with cocoa powder before serving."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": false
+    },
+    {
+      "id": "m25",
+      "categories": ["c7"],
+      "title": "Avocado Toast with Poached Egg",
+      "affordability": "affordable",
+      "price": 6.5,
+      "complexity": "simple",
+      "imageUrl": "https://media.istockphoto.com/id/2161461640/nl/foto/poached-eggs-on-smashed-avocado-with-sourdough-toast.jpg?s=612x612&w=0&k=20&c=vynMFpw3EQ8lp96ZtHt3Ft5nU_EeuQFGYt-AChGjtxk=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2018/05/08/19/28/avocado-3383632_1280.jpg",
+      "duration": 15,
+      "ingredients": [
+        "2 slices Sourdough Bread",
+        "1 ripe Avocado",
+        "2 Eggs",
+        "Chili Flakes",
+        "Salt & Pepper",
+        "Lime Juice",
+        "Microgreens or Cress (optional)"
+      ],
+      "steps": [
+        "Toast the bread until golden.",
+        "Scoop avocado into a bowl, mash with a fork. Season with salt, pepper, and lime juice.",
+        "Poach the eggs in simmering water for 3-4 minutes for a runny yolk.",
+        "Spread avocado on toast. Top with a poached egg.",
+        "Sprinkle with chili flakes and microgreens. Serve immediately."
+      ],
+      "isGlutenFree": false,
+      "isVegan": false,
+      "isVegetarian": true,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m26",
+      "categories": ["c10"],
+      "title": "Vietnamese Summer Rolls",
+      "affordability": "affordable",
+      "price": 9.25,
+      "complexity": "challenging",
+      "imageUrl": "https://media.istockphoto.com/id/2175801728/nl/foto/spring-rolls-summer-rolls-with-fresh-vegetables-and-meat-and-peanut-sauce-vietnamese-appetizer.jpg?s=612x612&w=0&k=20&c=6nXwwAehVSPf99JvVcHXE3-fZYZ5j9D1oDDUMfJc4M4=",
+      "alternativeImageUrl": "https://cdn.pixabay.com/photo/2017/01/31/09/30/rolls-2024440_1280.jpg",
+      "duration": 40,
+      "ingredients": [
+        "12 Rice Paper Wrappers",
+        "100g Rice Vermicelli Noodles",
+        "1 Carrot, julienned",
+        "1 Cucumber, julienned",
+        "Fresh Mint, Cilantro, Thai Basil",
+        "200g cooked Shrimp or Tofu",
+        "For Dipping: Hoisin Sauce, Peanut Butter, Sriracha"
+      ],
+      "steps": [
+        "Prepare noodles according to package. Rinse in cold water.",
+        "Prep all vegetables and herbs.",
+        "Dip a rice paper wrapper in warm water for a few seconds until pliable.",
+        "Lay on a damp towel. Place herbs, noodles, vegetables, and protein near the bottom third.",
+        "Fold sides in, then roll tightly from the bottom.",
+        "Repeat. Serve with peanut-hoisin dipping sauce."
+      ],
+      "isGlutenFree": true,
+      "isVegan": false,
+      "isVegetarian": false,
+      "isLactoseFree": true
+    },
+    {
+      "id": "m3",
+      "title": "Fresh Croissant",
+      "imageUrl": "https://media.istockphoto.com/id/629455902/nl/foto/french-boulangerie-fresh-croissant-for-sale.jpg?s=612x612&w=0&k=20&c=X2RjIFDMxyXQV9r2fPRIO8zBDyPh4RzKah0sIe-qoLA=",
+      "duration": 45,
+      "complexity": "moderate",
+      "affordability": "affordable",
+      "price": 2.5,
+      "isGlutenFree": false,
+      "isLactoseFree": false,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c9", "c7"],
+      "ingredients": [
+        "500g all-purpose flour",
+        "10g salt",
+        "50g sugar",
+        "10g yeast",
+        "250g butter",
+        "150ml water"
+      ],
+      "steps": [
+        "Mix flour, salt, sugar, and yeast.",
+        "Add water and knead into dough.",
+        "Chill dough for 30 minutes.",
+        "Roll out dough, add butter layers, and fold.",
+        "Repeat folding and chilling 3 times.",
+        "Cut into triangles, roll into crescents, and bake at 200°C for 15-20 minutes."
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Snail - Stockbeeld",
+      "imageUrl": "https://media.istockphoto.com/id/181957774/nl/foto/snail.jpg?s=612x612&w=0&k=20&c=9Z7Hzu3ZxGA2fWj-qZKRnsk6NjPaKHjCjP0_WPPrZ0Q=",
+      "duration": 60,
+      "complexity": "complex",
+      "affordability": "expensive",
+      "price": 15.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c9", "c6"],
+      "ingredients": [
+        "24 fresh snails",
+        "100g butter",
+        "4 garlic cloves",
+        "2 tbsp parsley",
+        "salt and pepper"
+      ],
+      "steps": [
+        "Clean and purge snails for 24 hours.",
+        "Boil snails in salted water for 10 minutes.",
+        "Prepare garlic butter with minced garlic and parsley.",
+        "Stuff snails into shells with butter mixture.",
+        "Bake at 180°C for 10-15 minutes."
+      ]
+    },
+
+    {
+      "id": "m6",
+      "title": "Currywurst with German Flag",
+      "imageUrl": "https://media.istockphoto.com/id/616117348/nl/foto/currywurst-with-german-flag.jpg?s=612x612&w=0&k=20&c=uayItDZR2VFFNOTzhgeBxAodqs2trxsZjJZzJhYzKHw=",
+      "duration": 20,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 5.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c4", "c2"],
+      "ingredients": [
+        "2 bratwurst sausages",
+        "100ml ketchup",
+        "1 tbsp curry powder",
+        "1 tsp paprika",
+        "1 tsp Worcestershire sauce"
+      ],
+      "steps": [
+        "Grill or fry sausages until browned.",
+        "Slice sausages into bite-sized pieces.",
+        "Mix ketchup, curry powder, paprika, and Worcestershire sauce.",
+        "Pour sauce over sausages and sprinkle with extra curry powder.",
+        "Serve with fries or bread."
+      ]
+    },
+
+    {
+      "id": "m8",
+      "title": "Wurst",
+      "imageUrl": "https://admin.expatica.com/de/wp-content/uploads/sites/6/2023/11/bratwurst-sauerkraut.jpg",
+      "duration": 15,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 4.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c4", "c2"],
+      "ingredients": [
+        "2 bratwurst sausages",
+        "100g sauerkraut",
+        "1 tbsp mustard",
+        "1 tsp caraway seeds"
+      ],
+      "steps": [
+        "Grill or pan-fry sausages until browned (10-15 min).",
+        "Heat sauerkraut with caraway seeds.",
+        "Serve sausages with sauerkraut and mustard on the side."
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Toast Hawaii",
+      "imageUrl": "https://media.istockphoto.com/id/936817946/nl/foto/sandwich-met-ananas.jpg?s=612x612&w=0&k=20&c=mknRbl1gYS6FfkDtvumFl3ZDwF2YmICGk8NF4otqpzg=",
+      "duration": 10,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 4.0,
+      "isGlutenFree": false,
+      "isLactoseFree": false,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c2", "c7"],
+      "ingredients": [
+        "1 slice white bread",
+        "1 slice ham",
+        "1 slice pineapple",
+        "1-2 slices cheddar",
+        "butter"
+      ],
+      "steps": [
+        "Butter bread, add ham and pineapple.",
+        "Top with cheese.",
+        "Bake at 200°C for 10 minutes."
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "French Cheeses with France Flag",
+      "imageUrl": "https://media.istockphoto.com/id/1025786918/nl/foto/franse-kaas-selectie.jpg?s=612x612&w=0&k=20&c=MYvVW5YVeRNw_AyESWb2030DZm6iMUb9k03bt1-V73w=",
+      "duration": 15,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 8.0,
+      "isGlutenFree": true,
+      "isLactoseFree": false,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c9", "c2", "c5"],
+      "ingredients": [
+        "200g Brie",
+        "200g Camembert",
+        "100g Roquefort",
+        "baguette slices",
+        "grapes"
+      ],
+      "steps": [
+        "Arrange cheeses on a platter.",
+        "Add baguette slices and grapes.",
+        "Serve at room temperature."
+      ]
+    },
+
+    {
+      "id": "m7",
+      "title": "Kartoffelpuffer",
+      "imageUrl": "https://admin.expatica.com/de/wp-content/uploads/sites/6/2023/11/kartoffelpuffer.jpg",
+      "duration": 30,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 3.5,
+      "isGlutenFree": false,
+      "isLactoseFree": true,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c4", "c5"],
+      "ingredients": [
+        "500g potatoes",
+        "1 egg",
+        "50g flour",
+        "1 onion",
+        "salt and pepper",
+        "oil for frying"
+      ],
+      "steps": [
+        "Grate potatoes and onion, squeeze out excess water.",
+        "Mix with egg, flour, salt, and pepper.",
+        "Heat oil in a pan.",
+        "Spoon mixture into pan, flatten into pancakes, and fry until golden (3-5 min per side).",
+        "Serve with applesauce or sour cream."
+      ]
+    },
+
+    {
+      "id": "m9",
+      "title": "Rouladen",
+      "imageUrl": "https://admin.expatica.com/de/wp-content/uploads/sites/6/2023/11/rouladen-plate.jpg",
+      "duration": 120,
+      "complexity": "complex",
+      "affordability": "moderate",
+      "price": 12.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c4"],
+      "ingredients": [
+        "4 thin beef slices",
+        "4 bacon strips",
+        "1 onion",
+        "2 pickles",
+        "2 tbsp mustard",
+        "200ml beef broth",
+        "1 tbsp flour"
+      ],
+      "steps": [
+        "Spread mustard on beef slices, add bacon, onion, and pickle, then roll up and secure with toothpicks.",
+        "Brown rolls in a pan.",
+        "Add beef broth, cover, and simmer for 1.5 hours.",
+        "Remove rolls, thicken broth with flour, and serve with rolls."
+      ]
+    },
+    {
+      "id": "m10",
+      "title": "Classic Cheeseburger",
+      "imageUrl": "https://media.istockphoto.com/id/618630648/nl/foto/homemade-cheese-smash-burger.jpg?s=612x612&w=0&k=20&c=tlX7178T20-he4Xtj-Ar1FRHld7YRS3XjSqdiAP3_8g=",
+      "duration": 20,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 7.0,
+      "isGlutenFree": false,
+      "isLactoseFree": false,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c3", "c2"],
+      "ingredients": [
+        "200g beef patty",
+        "1 bun",
+        "1 slice cheddar",
+        "lettuce",
+        "tomato",
+        "onion",
+        "ketchup",
+        "mustard"
+      ],
+      "steps": [
+        "Cook patty on grill or pan (3-4 min per side).",
+        "Toast bun.",
+        "Assemble with cheese, lettuce, tomato, onion, ketchup, and mustard."
+      ]
+    },
+    {
+      "id": "m11",
+      "title": "Bacon Burger",
+      "imageUrl": "https://media.istockphoto.com/id/587951686/nl/foto/homemade-breakfast-cheeseburger-with-bacon.jpg?s=612x612&w=0&k=20&c=ZT0cQvG-nHQ4wW6BF0DrwSyNpaAFmnSOegWW_74TpNs=",
+      "duration": 25,
+      "complexity": "simple",
+      "affordability": "moderate",
+      "price": 9.0,
+      "isGlutenFree": false,
+      "isLactoseFree": false,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c3"],
+      "ingredients": [
+        "200g beef patty",
+        "2 bacon strips",
+        "1 bun",
+        "1 slice cheddar",
+        "pickles",
+        "mayonnaise"
+      ],
+      "steps": [
+        "Cook patty and bacon (4-5 min).",
+        "Toast bun.",
+        "Assemble with cheese, bacon, pickles, and mayonnaise."
+      ]
+    },
+    {
+      "id": "m12",
+      "title": "Veggie Burger",
+      "imageUrl": "https://media.istockphoto.com/id/1248302421/nl/foto/vegan-falafel-burger-met-groenten-en-saus-donkere-achtergrond-kopieerruimte-gezond-plantaardig.jpg?s=612x612&w=0&k=20&c=5IbwOj7ho6HDj6kYZGEwafsh4eelIZYTAq_qwDc3djs=",
+      "duration": 20,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 6.5,
+      "isGlutenFree": false,
+      "isLactoseFree": true,
+      "isVegetarian": true,
+      "isVegan": true,
+      "categories": ["c3", "c5"],
+      "ingredients": [
+        "1 black bean patty",
+        "1 bun",
+        "lettuce",
+        "tomato",
+        "avocado",
+        "bun"
+      ],
+      "steps": [
+        "Cook patty (4-5 min per side).",
+        "Toast bun.",
+        "Assemble with lettuce, tomato, and avocado."
+      ]
+    },
+    {
+      "id": "m13",
+      "title": "Kangaroo Steak",
+      "imageUrl": "https://media.istockphoto.com/id/1622471849/nl/foto/food-in-display-for-the-photo-shoot.jpg?s=612x612&w=0&k=20&c=gw61jTSwZwH4ylMNa1M17xNUhO2WNY-H49FRW4jwXoI=",
+      "duration": 30,
+      "complexity": "moderate",
+      "affordability": "expensive",
+      "price": 18.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c6"],
+      "ingredients": [
+        "200g kangaroo steak",
+        "olive oil",
+        "rosemary",
+        "salt",
+        "pepper"
+      ],
+      "steps": [
+        "Marinate steak with oil, rosemary, salt, and pepper for 15 min.",
+        "Grill or pan-fry (3-4 min per side).",
+        "Rest for 5 min, then serve."
+      ]
+    },
+    {
+      "id": "m14",
+      "title": "Alligator Tail",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/70/Fried_Gator_Tail_%28505318016%29.jpg/375px-Fried_Gator_Tail_%28505318016%29.jpg",
+      "duration": 40,
+      "complexity": "moderate",
+      "affordability": "expensive",
+      "price": 20.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c6"],
+      "ingredients": [
+        "300g alligator tail",
+        "flour",
+        "cajun seasoning",
+        "oil",
+        "lemon"
+      ],
+      "steps": [
+        "Coat tail with flour and cajun seasoning.",
+        "Fry in oil until golden (5-7 min).",
+        "Squeeze lemon over and serve."
+      ]
+    },
+    {
+      "id": "m15",
+      "title": "Ostrich Egg Omelette",
+      "imageUrl": "https://media.istockphoto.com/id/1164496142/nl/foto/omelet-rijst-in-een-witte-schaal-op-houten-tafel.jpg?s=612x612&w=0&k=20&c=QTSZxbnSwl5qvvigRIkHG1H9FFIJdv3j-Q3otfGAgy4=",
+      "duration": 25,
+      "complexity": "simple",
+      "affordability": "expensive",
+      "price": 15.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c6", "c7"],
+      "ingredients": ["1 ostrich egg", "salt", "pepper", "butter"],
+      "steps": [
+        "Beat egg with salt and pepper.",
+        "Heat butter in pan.",
+        "Cook omelette (5-7 min), fold, and serve."
+      ]
+    },
+    {
+      "id": "m16",
+      "title": "Sushi Roll",
+      "imageUrl": "https://media.istockphoto.com/id/1400729413/nl/foto/sushi-assortment-on-dark-background.jpg?s=612x612&w=0&k=20&c=COXaDgIoPQ9-1LUd8mMuQN9gxgPoCG0ztPdhO8CdD9Q=",
+      "duration": 30,
+      "complexity": "moderate",
+      "affordability": "moderate",
+      "price": 10.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c8"],
+      "ingredients": [
+        "100g sushi rice",
+        "1 nori sheet",
+        "50g tuna",
+        "soy sauce",
+        "wasabi"
+      ],
+      "steps": [
+        "Cook and cool rice.",
+        "Place rice on nori, add tuna.",
+        "Roll tightly, slice, and serve with soy sauce and wasabi."
+      ]
+    },
+    {
+      "id": "m17",
+      "title": "Pad Thai",
+      "imageUrl": "https://media.istockphoto.com/id/1287590963/nl/foto/pad-thai.jpg?s=612x612&w=0&k=20&c=E3BxPAF_5AfO-HmS0Ec274acOJWbcb2SlrtgaWtwA5g=",
+      "duration": 25,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 8.0,
+      "isGlutenFree": false,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c8", "c2"],
+      "ingredients": [
+        "200g rice noodles",
+        "100g shrimp",
+        "2 tbsp peanut sauce",
+        "1 egg",
+        "peanuts"
+      ],
+      "steps": [
+        "Soak noodles in water.",
+        "Stir-fry shrimp, add noodles and sauce.",
+        "Scramble egg, mix, and top with peanuts."
+      ]
+    },
+    {
+      "id": "m18",
+      "title": "Chicken Teriyaki",
+      "imageUrl": "https://media.istockphoto.com/id/1192111154/nl/foto/top-uitzicht-van-zelfgemaakte-kip-teriyaki-gegrild-met-rijst-wortel-broccoli-op-de-zwarte-kom.jpg?s=612x612&w=0&k=20&c=HsY18QBpYegzIR117Rqvbarpr5Onc3NdaiFK0egSM34=",
+      "duration": 30,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 9.0,
+      "isGlutenFree": false,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c8"],
+      "ingredients": [
+        "200g chicken breast",
+        "3 tbsp teriyaki sauce",
+        "rice",
+        "sesame seeds"
+      ],
+      "steps": [
+        "Marinate chicken in teriyaki sauce for 10 min.",
+        "Cook chicken (5-7 min per side).",
+        "Serve with rice and sesame seeds."
+      ]
+    },
+    {
+      "id": "m19",
+      "title": "Chocolate Mousse",
+      "imageUrl": "https://media.istockphoto.com/id/1269099300/nl/foto/heerlijke-chocolademousse-of-pannacota.jpg?s=612x612&w=0&k=20&c=Zy9N_lO6gMvi8nM8HiyeMjbks1kzhNmopS7JTRlOSBM=",
+      "duration": 20,
+      "complexity": "simple",
+      "affordability": "moderate",
+      "price": 5.0,
+      "isGlutenFree": true,
+      "isLactoseFree": false,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c11"],
+      "ingredients": [
+        "200g dark chocolate",
+        "3 eggs",
+        "50g sugar",
+        "200ml cream"
+      ],
+      "steps": [
+        "Melt chocolate.",
+        "Whisk eggs and sugar, fold into chocolate.",
+        "Whip cream, fold in, chill for 1 hour."
+      ]
+    },
+    {
+      "id": "m20",
+      "title": "Apple Pie",
+      "imageUrl": "https://media.istockphoto.com/id/627645626/nl/foto/apple-pie.jpg?s=612x612&w=0&k=20&c=iCUG5pfTh_F4B5X7tXr_lA4uYHV60rj-s45322c06Ok=",
+      "duration": 60,
+      "complexity": "moderate",
+      "affordability": "moderate",
+      "price": 6.0,
+      "isGlutenFree": false,
+      "isLactoseFree": false,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c11"],
+      "ingredients": [
+        "200g flour",
+        "100g butter",
+        "4 apples",
+        "50g sugar",
+        "cinnamon"
+      ],
+      "steps": [
+        "Mix flour and butter into dough.",
+        "Slice apples, mix with sugar and cinnamon.",
+        "Roll dough, add apples, bake at 180°C for 40 min."
+      ]
+    },
+    {
+      "id": "m21",
+      "title": "Tiramisu",
+      "imageUrl": "https://media.istockphoto.com/id/956986120/nl/foto/italiaans-dessert-tiramisu-met-mascarpone-kaas-en-espressokoffie.jpg?s=612x612&w=0&k=20&c=jRaH-5-wYOBC581eXt9F9pExyEATk-IbaNOWNMVt7Bw=",
+      "duration": 30,
+      "complexity": "simple",
+      "affordability": "moderate",
+      "price": 7.0,
+      "isGlutenFree": false,
+      "isLactoseFree": false,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c11", "c2"],
+      "ingredients": [
+        "200g mascarpone",
+        "100g ladyfingers",
+        "2 tbsp coffee",
+        "2 tbsp cocoa"
+      ],
+      "steps": [
+        "Dip ladyfingers in coffee.",
+        "Layer with mascarpone, dust with cocoa.",
+        "Chill for 1 hour."
+      ]
+    },
+    {
+      "id": "m22",
+      "title": "Lemon Tart",
+      "imageUrl": "https://media.istockphoto.com/id/2231448466/nl/foto/nonnas-tart-italian-shortcrust-pastry-tart-filled-with-lemon-cream-traditional-recipe-from-the.jpg?s=612x612&w=0&k=20&c=lbqWKS6ujUhNb4WlXMEhMTXTBLHMvPftmCTYaS-iBRw=",
+      "duration": 50,
+      "complexity": "moderate",
+      "affordability": "moderate",
+      "price": 6.5,
+      "isGlutenFree": false,
+      "isLactoseFree": false,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c11"],
+      "ingredients": [
+        "150g flour",
+        "75g butter",
+        "2 lemons",
+        "100g sugar",
+        "2 eggs"
+      ],
+      "steps": [
+        "Make pastry with flour and butter.",
+        "Mix lemon juice, zest, sugar, and eggs.",
+        "Bake crust, add filling, bake at 160°C for 30 min."
+      ]
+    },
+    {
+      "id": "m23",
+      "title": "Cheesecake",
+      "imageUrl": "https://media.istockphoto.com/id/2152360017/nl/foto/strawberry-cheesecake.jpg?s=612x612&w=0&k=20&c=f3dSr0OPO9pWnOO2u-Httexn3yRHfpLt7PIof8LJS6I=",
+      "duration": 70,
+      "complexity": "moderate",
+      "affordability": "moderate",
+      "price": 8.0,
+      "isGlutenFree": false,
+      "isLactoseFree": false,
+      "isVegetarian": true,
+      "isVegan": false,
+      "categories": ["c11"],
+      "ingredients": [
+        "200g graham crackers",
+        "100g butter",
+        "500g cream cheese",
+        "150g sugar",
+        "3 eggs"
+      ],
+      "steps": [
+        "Crush crackers, mix with butter, press into pan.",
+        "Beat cream cheese and sugar, add eggs.",
+        "Bake at 160°C for 50 min, chill."
+      ]
+    },
+    {
+      "id": "m24",
+      "title": "Fruit Sorbet",
+      "imageUrl": "https://media.istockphoto.com/id/1254201113/nl/foto/eigengemaakte-bosbessenlollys-op-grijze-achtergrond.jpg?s=612x612&w=0&k=20&c=qoe4g4C-C6HvfcCDK-iynWD969ltzleMvPPE1VQ3xcc=",
+      "duration": 15,
+      "complexity": "simple",
+      "affordability": "affordable",
+      "price": 4.5,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": true,
+      "isVegan": true,
+      "categories": ["c11", "c2", "c5"],
+      "ingredients": ["300g mango", "100g sugar", "100ml water"],
+      "steps": [
+        "Blend mango with sugar and water.",
+        "Freeze for 2 hours, stirring occasionally.",
+        "Serve chilled."
+      ]
+    },
+    {
+      "id": "m25",
+      "title": "Beef Stew",
+      "imageUrl": "https://i2.wp.com/www.downshiftology.com/wp-content/uploads/2023/09/Beef-Stew-main.jpg",
+      "duration": 150,
+      "complexity": "complex",
+      "affordability": "moderate",
+      "price": 12.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c12"],
+      "ingredients": [
+        "500g beef",
+        "2 carrots",
+        "2 potatoes",
+        "1 onion",
+        "500ml beef broth"
+      ],
+      "steps": [
+        "Brown beef in a pot.",
+        "Add chopped vegetables and broth.",
+        "Simmer for 2 hours until tender."
+      ]
+    },
+    {
+      "id": "m26",
+      "title": "Shepherd's Pie",
+      "imageUrl": "https://media.istockphoto.com/id/1410661212/nl/foto/classic-shepherds-pie.jpg?s=612x612&w=0&k=20&c=eBJRKkKUsnPgKD_Mke9cfcqfkTqtO6hDoTLOqghl_us=",
+      "duration": 90,
+      "complexity": "moderate",
+      "affordability": "moderate",
+      "price": 10.0,
+      "isGlutenFree": false,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c12"],
+      "ingredients": [
+        "400g ground lamb",
+        "2 potatoes",
+        "1 onion",
+        "100ml stock",
+        "butter"
+      ],
+      "steps": [
+        "Cook lamb with onion, add stock.",
+        "Mash potatoes with butter.",
+        "Layer meat, top with mash, bake at 200°C for 20 min."
+      ]
+    },
+    {
+      "id": "m27",
+      "title": "Lasagna",
+      "imageUrl": "https://media.istockphoto.com/id/535851351/nl/foto/lasagna-on-a-square-white-plate.jpg?s=612x612&w=0&k=20&c=cECCrmuzpSDmp2RiXdq_Lo1M7NpI1_S-NKc5th9QbZ8=",
+      "duration": 120,
+      "complexity": "complex",
+      "affordability": "moderate",
+      "price": 13.0,
+      "isGlutenFree": false,
+      "isLactoseFree": false,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c12"],
+      "ingredients": [
+        "300g lasagna sheets",
+        "400g beef",
+        "200g mozzarella",
+        "500ml tomato sauce"
+      ],
+      "steps": [
+        "Cook beef with sauce.",
+        "Layer sheets, meat, and cheese in a dish.",
+        "Bake at 180°C for 45 min."
+      ]
+    },
+    {
+      "id": "m28",
+      "title": "Pork Roast",
+      "imageUrl": "https://media.istockphoto.com/id/1283294577/nl/foto/zondag-geroosterd-varkensvlees-ossenhaas-sappig-en-sappig-ovengebakken-stuk-vlees-ingewreven.jpg?s=612x612&w=0&k=20&c=3lbaUhh1njEW5GRXUFjCq2pGz3S9P826RxaT0J5wgnQ=",
+      "duration": 180,
+      "complexity": "complex",
+      "affordability": "moderate",
+      "price": 14.0,
+      "isGlutenFree": true,
+      "isLactoseFree": true,
+      "isVegetarian": false,
+      "isVegan": false,
+      "categories": ["c12"],
+      "ingredients": [
+        "1kg pork shoulder",
+        "2 garlic cloves",
+        "rosemary",
+        "olive oil",
+        "salt"
+      ],
+      "steps": [
+        "Rub pork with garlic, rosemary, oil, and salt.",
+        "Roast at 160°C for 2.5 hours.",
+        "Rest for 15 min, then slice."
+      ]
+    }
+  ]
+}
